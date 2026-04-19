@@ -67,6 +67,7 @@ char* get_grade(float average) {
 
 /* Function to print individual records neatly */
 
+
 void print_student_record(char name[], float average, char* grade) {
     printf("%-5s | Average: %6.2f | Status: %s\n", name, average, grade);
 }
